@@ -31,4 +31,6 @@ Inputs stay on your device. No account, bank connection or analytics. The app wo
 
 ## Author
 
-Copyright © 2026 [YC - Z3ld0](https://www.ycojuc.dev/).
+SpendSift was designed, developed and is maintained by [YC - Z3ld0](https://www.ycojuc.dev/).
+
+© 2026 · [MIT License](LICENSE)

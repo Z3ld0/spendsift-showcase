@@ -1,5 +1,6 @@
 {
   "name": "spendsift",
+  "license": "MIT",
   "version": "1.0.0",
   "description": "SpendSift · Detector de fugas de gastos de YC - Z3ld0",
   "scripts": {

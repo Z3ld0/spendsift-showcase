@@ -31,4 +31,6 @@ Vos données restent sur votre appareil. Aucun compte, accès bancaire ni suivi.
 
 ## Auteur
 
-Copyright © 2026 [YC - Z3ld0](https://www.ycojuc.dev/).
+SpendSift a été conçu et développé par [YC - Z3ld0](https://www.ycojuc.dev/), qui en assure la maintenance.
+
+© 2026 · [Licence MIT](LICENSE)
