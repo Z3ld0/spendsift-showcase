@@ -1,7 +1,7 @@
 {
   "name": "spendsift",
   "version": "1.0.0",
-  "description": "SpendSift · Detector de fugas de gastos de Yediel Cojuc",
+  "description": "SpendSift · Detector de fugas de gastos de YC - Z3ld0",
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
@@ -15,7 +15,7 @@
     "test:guide": "node tests/guide.mjs",
     "test:statement": "node tests/statement.mjs"
   },
-  "author": "Yediel Cojuc",
+  "author": "YC - Z3ld0",
   "type": "module",
   "private": true,
   "dependencies": {

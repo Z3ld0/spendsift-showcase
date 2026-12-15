@@ -1,26 +1,34 @@
 # SpendSift
 
-A spending review that shows the transactions behind each finding.
+**English** · [Español](README.es.md) · [Français](README.fr.md)
 
-[Open SpendSift](https://www.ycojuc.dev/herramientas/spendsift/) · [Portfolio](https://www.ycojuc.dev/)
+**See where your spending goes and verify what you saved.**
 
-Import a CSV locally or start with sample transactions, then choose what is worth reducing.
+Import a statement locally. Review each finding against the transactions behind it, then compare it with a later statement.
+
+[Open the app](https://www.ycojuc.dev/herramientas/spendsift/)
+
+![SpendSift | Sample workspace](docs/preview.png)
 
 ## What it does
 
-- Spot recurring charges, fees, and small purchases with supporting transactions.
-- Track changes and compare a later statement to confirm whether a charge dropped or returned.
-- Keep observed savings separate from estimates.
+- Surface recurring charges, fees and frequent small purchases.
+- Keep estimated cuts separate from savings you’ve recorded.
+- Check whether a charge fell, returned or needs more evidence.
 
-## Try it locally
+## Run locally
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Run `npm test` for automated tests or `npm run build` for a static build. The installed web app supports offline use after setup. The interface is available in English, Español and Français, with separate ISO currency choices.
+Verify with `npm test` and `npm run build`.
 
-**Your data stays on your device.** No account or bank connection is required. Local records are optional; encrypted backup files are exported only when you choose.
+## Privacy
 
-Maintained by [Yediel Cojuc](https://www.ycojuc.dev/).
+Inputs stay on your device. No account, bank connection or analytics. The app works offline after its first load.
+
+## Author
+
+Copyright © 2026 [YC - Z3ld0](https://www.ycojuc.dev/).
