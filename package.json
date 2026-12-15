@@ -2,7 +2,7 @@
   "name": "spendsift",
   "license": "MIT",
   "version": "1.0.0",
-  "description": "SpendSift · Detector de fugas de gastos de YC - Z3ld0",
+  "description": "SpendSift · Detector de fugas de gastos de Yedi Cojuc",
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
@@ -16,7 +16,7 @@
     "test:guide": "node tests/guide.mjs",
     "test:statement": "node tests/statement.mjs"
   },
-  "author": "YC - Z3ld0",
+  "author": "Yedi Cojuc",
   "type": "module",
   "private": true,
   "dependencies": {

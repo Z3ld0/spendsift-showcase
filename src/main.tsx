@@ -38,7 +38,7 @@ function Signature(){
       document.removeEventListener('visibilitychange',refresh)
     }
   },[])
-  return <span className="signature" lang="en-CA">Made by <a href="https://www.ycojuc.dev/" target="_blank" rel="noopener noreferrer">YC - Z3ld0</a> · {year}</span>
+  return <span className="signature" lang="en-CA">Made by <a href="https://www.ycojuc.dev/" target="_blank" rel="noopener noreferrer">Yedi Cojuc</a> · {year}</span>
 }
 function Totals({summary,rows,currency,locale,open}:{summary:Summary, rows:Row[],currency:string,locale:Locale,open:(modal:DialogName)=>void}){
   const t=labels(locale)

@@ -38,8 +38,8 @@ async function checkSignature(page,year){
   const signature=page.locator('footer .signature')
   await signature.waitFor()
   await page.evaluate(()=>document.fonts.ready)
-  assert.equal(await signature.textContent(),`Made by YC - Z3ld0 · ${year}`)
-  const author=signature.getByRole('link',{name:'YC - Z3ld0'})
+  assert.equal(await signature.textContent(),`Made by Yedi Cojuc · ${year}`)
+  const author=signature.getByRole('link',{name:'Yedi Cojuc'})
   assert.equal(await author.getAttribute('href'),'https://www.ycojuc.dev/')
   assert.equal(await author.getAttribute('target'),'_blank')
   assert.ok(await signature.evaluate(el=>{
