@@ -1,0 +1,95 @@
+.fu-links,.fu-history-link,.fu-row,.fu-tools,.fu-status,.fu-link,.fu-dismiss,.fu-evidence span,.fu-current {
+  display:flex;align-items:center;gap:8px
+}
+.fu-links {gap:0 16px;flex-wrap:wrap}
+.fu-history-link {font-size:.885rem;color:#dedde2;margin-top:8px;font-weight:490;min-height:26px;letter-spacing:-.01em}
+.fu-history-link::before {content:"";height:15px;width:1px;background:#3a393e;margin-right:7px}
+.fu-history-link:hover,.fu-link:hover,.fu-dismiss:hover {color:white}
+.fu-actions {font-size:.87rem;margin-block:14px}
+.fu-actions:not(:empty) {border-block:1px solid var(--line);padding:8px 0 14px}
+.fu-row,.fu-tools,.fu-current {justify-content:space-between;flex-wrap:wrap}
+.fu-row>strong {font-weight:550}
+.fu-link,.fu-dismiss {color:#ff9388;min-height:36px;letter-spacing:-.01em;font-size:.83rem;text-align:left}
+.fu-dismiss,.fu-tools .fu-link:last-child {color:#c1c0c8}
+.fu-start {display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:9px;margin-top:6px}
+.fu-start .secondary {font-size:.835rem;line-height:1.35;padding:9px 10px;min-height:46px}
+.fu-start .secondary:first-child {color:#ff9a8e;background:#211313;border-color:#60312f}
+.fu-start .secondary:first-child:hover {background:#381a1a}
+.fu-current {color:#c4c3ca;font-size:.81rem;line-height:1.45;margin-top:12px;gap:0 8px}
+.fu-current span {overflow-wrap:anywhere}
+.fu-start button:focus-visible,.fu-choices button:focus-visible,.fu-date-controls button:focus-visible {outline-offset:2px}
+.fu-editor,.fu-side,.fu-date,.fu-history,.fu-record,.fu-storage,.fu-result {display:grid;min-width:0;align-content:start}
+.fu-editor {gap:18px;grid-template-columns:minmax(0,1fr)}
+.fu-editor small,.fu-history small {display:block;line-height:1.45}
+.fu-side {gap:12px;grid-template-columns:minmax(0,1fr)}
+.fu-side label {align-content:start}
+.fu-side label select {text-overflow:ellipsis}
+.fu-row,.fu-values,.fu-evidence,.fu-current {font-variant-numeric:tabular-nums}
+.fu-evidence {padding:13px 15px;background:#151518;border-radius:12px;border:1px solid #29292d}
+.fu-evidence>div,.fu-values>div {display:flex;gap:8px;justify-content:space-between;font-size:.84rem;line-height:1.55;align-items:baseline;color:#c2c1c8}
+.fu-evidence>div+div {margin-top:6px}
+.fu-evidence strong,.fu-values strong {font-weight:540;text-align:right;overflow-wrap:anywhere;color:#f4f4f6}
+.fu-evidence>div:last-child {border-top:1px solid #303035;padding-top:8px;margin-top:8px;font-size:.93rem;color:#faf9fc}
+.fu-evidence>div:last-child strong,.sheet .fu-existing,.sheet .fu-warning,.fu-history .fu-status {color:#ff968b}
+.fu-date {gap:8px}
+.fu-date time {color:#eeeef0;font-weight:550}
+.fu-date-controls {display:flex;gap:8px;align-items:stretch;flex-wrap:wrap}
+.fu-date-controls input {flex:1 1 146px;max-width:100%}
+.fu-date-controls .secondary {flex:1 0 auto;font-size:.84rem;padding-inline:9px}
+.fu-date .fu-status,.fu-history small.fu-status {display:flex;gap:6px;font-size:.8rem;color:#ff9a90}
+.fu-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:end}
+.fu-input {position:relative;display:block}
+.sheet .fu-input input {padding-right:51px;font-variant-numeric:tabular-nums}
+.fu-input b {font-weight:500;color:#c6c5ca;position:absolute;right:11px;top:50%;transform:translateY(-50%);pointer-events:none}
+.fu-result,.fu-storage {gap:10px;padding-top:14px;border-top:1px solid #303034}
+.sheet .fu-result h3,.sheet .fu-record h3 {margin:0}
+.fu-result .fu-row {min-height:36px;font-size:.86rem}
+.fu-choices {display:flex;gap:6px;flex-wrap:wrap}
+.fu-choices button {flex:1 1 auto;background:#151517;border:1px solid #36363d;border-radius:9px;min-height:43px;padding:8px 10px;color:#dad9de;font-size:.83rem}
+.fu-choices button:hover {background:#212126}
+.fu-choices button[aria-pressed=true] {background:#2c1516;border-color:#c45750;color:#ffaca3}
+.fu-storage .check {line-height:1.4;cursor:pointer}
+.fu-storage .check input {flex:none;margin:0}
+.fu-submit {grid-column:1/-1;border-top:1px solid #303034;padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fu-submit .actions {margin:0 0 0 auto;flex-wrap:wrap}
+.fu-submit .actions button {min-height:46px;padding-block:8px}
+.sheet .fu-submit p.alert {margin:0;flex:1 1 215px}
+.fu-history {gap:15px;grid-template-columns:minmax(0,1fr)}
+.fu-summary {background:#171113;border:1px solid #422524;border-radius:12px;padding:15px 17px;overflow-wrap:anywhere}
+.sheet .fu-summary h3 {font-size:.88rem;margin:0 0 14px;color:#ff9388}
+.fu-summary strong {display:block;font-size:1.14rem;letter-spacing:-.03em;font-weight:570;margin-top:4px}
+.fu-summary .fu-pair {align-items:start}
+.fu-rows {border-bottom:1px solid #303034}
+.fu-record {gap:6px;border-top:1px solid #303034;padding:18px 0 11px;overflow-wrap:anywhere}
+.fu-record .fu-row>h3 {font-size:1.1rem}
+.fu-record p b {font-weight:510;color:#faf9fb}
+.fu-values {margin-top:8px;padding-left:13px;border-left:2px solid #92433d}
+.fu-values>span {display:block;color:#cfced4;font-size:.82rem;margin-bottom:4px}
+.fu-tools {gap:5px 14px}
+.fu-tools button.secondary {font-size:.85rem;flex-wrap:wrap}
+.fu-empty {text-align:center;padding:21px 10px 32px}
+.fu-empty svg {color:var(--coral)}
+.sheet .fu-empty h3 {font-size:1.15rem;margin:10px 0 8px}
+@media(min-width:800px){
+  .fu-editor {grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 0}
+  .fu-editor>.fu-side:first-child {padding-right:23px}
+  .fu-editor>.fu-side:nth-child(2) {border-left:1px solid #303034;padding-left:23px}
+}
+@media(max-width:519px){
+  .fu-links {column-gap:12px}
+  .fu-history-link {font-size:.84rem;margin-top:6px}
+  .fu-history-link::before {margin-right:3px}
+  .fu-start .secondary {font-size:.8rem}
+  .fu-start svg {display:none}
+  .fu-editor .fu-side+.fu-side {padding-top:18px;border-top:1px solid #303034}
+  .fu-submit .actions {width:100%}
+  .fu-submit .actions button {padding-inline:11px}
+  .fu-submit .actions .primary {flex:1}
+  .fu-summary strong {font-size:1rem}
+}
+@media(max-width:359px){
+  .fu-history-link::before {display:none}
+  .fu-links {column-gap:11px}
+  .fu-pair {gap:9px}
+  .fu-choices button {padding-inline:7px}
+}

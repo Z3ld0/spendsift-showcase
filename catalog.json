@@ -1,0 +1,19 @@
+{
+  "name": "SpendSift",
+  "author": "Yediel Cojuc",
+  "path": "/herramientas/spendsift/",
+  "icon": "/herramientas/spendsift/icons/icon-512-maskable.png",
+  "free": true,
+  "en-CA": {
+    "subtitle": "Expense leak detector",
+    "description": "Review subscriptions, fees and possible duplicate charges. See the transactions behind each finding and choose what to cut over four weeks. Your data stays on your device."
+  },
+  "es-MX": {
+    "subtitle": "Detector de fugas de gastos",
+    "description": "Revisa suscripciones, comisiones y posibles cargos duplicados. Consulta los movimientos de cada hallazgo y elige qué recortar en cuatro semanas. Tus datos se quedan en tu dispositivo."
+  },
+  "fr-CA": {
+    "subtitle": "Détecteur de dépenses superflues",
+    "description": "Repérez les abonnements, les frais et les doublons possibles. Consultez les opérations en cause et choisissez les dépenses à réduire sur quatre semaines. Vos données restent sur votre appareil."
+  }
+}

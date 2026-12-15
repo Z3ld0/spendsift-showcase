@@ -1,0 +1,96 @@
+.guide-launch,.g-top,.g-tools,.g-controls,.g-controls button,.g-sum,.g-panel h3,.g-money span {display:flex;align-items:center;gap:8px}
+.guide-launch {font-size:.885rem;color:#ff8d82;margin-top:8px;font-weight:490;min-height:26px;letter-spacing:-.01em}
+.guide-launch:hover {color:white}
+.sheet .guide-launch {margin:0 0 16px}
+.guide {background:#0a0a0c;color:#f6f6f8;padding:0;border:1px solid #37363c;border-radius:21px;width:min(940px,95vw);max-width:none;max-height:94dvh;overflow:auto;overscroll-behavior:contain}
+.guide::backdrop {background:rgb(0 0 0/.83)}
+.g-top,.g-controls {justify-content:space-between;padding:16px 26px}
+.g-tools {gap:14px}
+.guide .brand strong {font-size:1.28rem}
+.guide .brand img {width:32px;height:32px}
+.guide .icon-button {width:36px;min-height:36px}
+.g-progress {display:flex;gap:5px}
+.g-progress span {background:#27272b;height:2px;flex:1}
+.g-progress .reached {background:#ff675e}
+.g-work {display:grid;grid-template-columns:42% minmax(0,1fr)}
+.g-left {padding:38px 28px 146px 32px;position:relative;overflow:hidden;background:#040405;isolation:isolate}
+.g-step {font-weight:560;font-size:.86rem;color:#ff8a80}
+.g-step span {font-weight:430;color:#b8b6bd}
+.g-left h2 {font-size:clamp(1.78rem,3vw,2.38rem);letter-spacing:-.048em;line-height:1.1;margin-top:17px;font-weight:590;text-wrap:balance}
+.g-left h2:focus {outline:none}
+.g-left p {font-size:1rem;line-height:1.58;color:#c7c6cb;margin-top:17px;text-wrap:pretty}
+.g-mark {position:absolute;inset:auto 0 0;height:151px;z-index:-1}
+.g-mark .signal {width:100%;height:100%;mask-image:linear-gradient(0deg,black 78%,transparent);right:0;bottom:0}
+.g-mobile-mark {display:none}
+.g-right {min-width:0;padding:29px;display:flex;flex-direction:column;justify-content:center;border-left:1px solid #252528}
+.g-money {padding-bottom:23px}
+.g-money span {color:#cac8ce;font-size:.92rem}
+.g-money span svg {color:var(--coral)}
+.g-money strong {display:block;font-size:clamp(1.9rem,3.6vw,2.65rem);font-weight:570;letter-spacing:-.045em;margin-top:6px;overflow-wrap:anywhere}
+.g-panel {border:1px solid #353439;border-radius:15px;overflow:hidden;background:var(--panel);container-type:inline-size}
+.g-panel h3,.g-sum {display:flex;justify-content:space-between;align-items:center;gap:10px;padding:15px 17px;font-size:.96rem;letter-spacing:-.01em;font-weight:550;border-bottom:1px solid #2a292d}
+.g-panel h3 span {font-variant-numeric:tabular-nums;color:#ff958c}
+.g-panel .ds-finding-row {border:0;background:#1c1011;box-shadow:inset 3px 0 var(--coral)}
+.g-panel .ds-finding-row:hover {background:#301819}
+.g-panel .ds-finding-row:focus-visible {outline-offset:-4px}
+.g-panel .ds-finding-chevron {color:var(--coral)}
+.g-separate {font-size:.83rem;line-height:1.5;color:#b2b1b9;margin-top:15px}
+.g-right .primary,.g-right .ds-plan-toggle {margin-top:20px;width:100%;justify-content:center;min-height:46px}
+.g-right .ds-plan-toggle {background:#ff6c62;color:#200504;font-weight:610;border:0}
+.g-right .ds-plan-toggle:not(:disabled):hover {background:#ff8980}
+.g-right .ds-toggle-check {border:1px solid currentColor}
+.g-tape .ds-movement-row {min-height:72px}
+.g-tape .ds-movement-row:last-child {border-bottom:0}
+.g-tape .ds-movement-row--linked {animation:trace-charge .36s ease-out both}
+.g-tape .ds-movement-row--linked:nth-of-type(2) {animation-delay:.075s}
+.g-tape .ds-movement-row--linked:nth-of-type(4) {animation-delay:.15s}
+.g-sum {padding:14px 0;letter-spacing:0;font-size:.94rem}
+.g-sum span {color:#b9b8c1;font-weight:440}
+.g-sum strong {font-weight:580;font-variant-numeric:tabular-nums;text-align:right;overflow-wrap:anywhere}
+.g-right .ds-cut-control {margin:21px 0 12px}
+.g-right .ds-cut-control>span {font-size:.9rem;color:#ebeaef}
+.g-right .ds-cut-control input {font-size:1.25rem;height:52px}
+.g-right .ds-cut-control small {font-size:.95rem}
+.g-choices {display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}
+.g-choices button {flex:1 0 auto;border:1px solid #39393f;border-radius:9px;padding:9px 7px;font-size:.83rem}
+.g-choices button[aria-pressed=true],.g-choices button:hover {background:#251414;border-color:#733831;color:#ff9f93}
+.g-live strong,.guide[data-step="4"] .g-money strong {animation:amount-change .32s ease-out}
+.g-controls {border-top:1px solid #26262c;padding:11px 27px}
+.g-controls button {font-size:.9rem;min-height:42px;color:#c0bfc6}
+.g-controls button:hover {color:white}
+.g-controls button:last-child {margin-left:auto}
+@keyframes trace-charge {from {background-color:#462122;box-shadow:inset 5px 0 #ffb9af}to {background-color:#241214;box-shadow:inset 3px 0 var(--coral)}}
+@keyframes amount-change {from {color:var(--coral);transform:translateY(3px)}to {color:#fff;transform:translateY(0)}}
+@media(max-width:760px){
+  .guide {width:100%;height:100dvh;max-height:100dvh;border:none;border-radius:0;margin:0;inset:0;background:#050506;padding:env(safe-area-inset-top) max(0px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(0px,env(safe-area-inset-left))}
+  .guide[open] {display:flex;flex-direction:column}
+  .g-top {padding:13px 18px}
+  .g-work {display:flex;flex-direction:column;flex:1}
+  .g-left {padding:22px 19px 18px;background:transparent;overflow:visible}
+  .g-left h2 {font-size:1.78rem;margin-top:10px}
+  .g-left p {margin-top:10px;line-height:1.45;font-size:.94rem}
+  .g-right {padding:0 18px 15px;border:none}
+  .g-step {font-size:.82rem}
+  .g-mark {display:none}
+  .guide[data-step="1"] .g-money {overflow:hidden;position:relative;isolation:isolate;padding:19px 0}
+  .g-mobile-mark {display:block;position:relative;flex:1;max-height:150px;margin-top:auto;overflow:hidden;isolation:isolate}
+  .g-mobile-mark .signal {width:100%;bottom:0;height:100%;max-height:150px;opacity:.78;mask-image:linear-gradient(0deg,black 60%,transparent)}
+  .g-panel .ds-finding-row {min-height:92px}
+  .g-panel h3 {font-size:.89rem;padding:13px 15px}
+  .g-tape .ds-movement-row {min-height:66px}
+  .g-tape .ds-movement-main>span {display:none}
+  .g-tape .ds-movement-main strong {font-size:.94rem}
+  .g-controls {padding:8px 18px}
+  .g-right .primary,.g-right .ds-plan-toggle {margin-top:14px}
+  .g-right .ds-cut-control {margin-top:16px}
+}
+@media(max-width:519px){
+  .tools .help-button {display:inline-flex;border:0;background:none;color:#c4c4c9;width:27px}
+  .guide-launch {font-size:.84rem;margin-top:6px}
+  .main-head {margin-top:20px;gap:13px}
+}
+@media(max-width:355px){
+  .tools .help-button {width:21px}
+  .tools .language,.tools .code {padding-inline:3px;gap:2px}
+  .tools .pwaInstall__button {min-width:32px;padding-inline:4px}
+}
